@@ -10,4 +10,4 @@ gallery:
   - src: /images/hirek/kepernyokep-2026-11-30-113934.png
     alt: felvételi 2
 ---
-Kérjük tekintsétek meg a tájékoztatót a központi írásbeli felvételi vizsgákról!
+Kérjük tekintsétek meg a tájékoztatót a központi írásbeli felvételi vizsgákról! A képekra kattintva/koppintva nyílik meg a kétoldalas tájékoztató teljes szövege.
